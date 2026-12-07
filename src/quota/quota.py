@@ -1,11 +1,5 @@
-"""Quota system: tracks the player's $Money and the quota of the active round.
 
-The quota is the amount of $Money the player must have at the end of a round
-to survive. If the quota is met, the next round starts with a higher quota.
-If not, the game is over.
 
-See docs/quota_system.md for the formula and examples.
-"""
 import math
 
 from src.game_state.game_state import GameState, State
@@ -21,10 +15,7 @@ def calculate_quota(
         growth: float = QUOTA_GROWTH,
         rounding: int = QUOTA_ROUNDING,
 ) -> int:
-    """Return the quota for a given round.
-
-    quota(n) = ceil(base_quota * growth ** (n - 1) / rounding) * rounding
-    """
+    
     if round_number < 1:
         raise ValueError("round_number must be >= 1")
     raw_quota = base_quota * growth ** (round_number - 1)
@@ -75,15 +66,9 @@ class QuotaSystem:
     def end_of_round_check(
             self, game_state: GameState, auto_advance: bool = False
     ) -> State:
-        """Compare $Money with the quota and update the game state.
+        
 
-        - money >= quota -> state becomes UPGRADE and the quota of the next
-          round is calculated. With auto_advance=True the next round is
-          started immediately (skips the UPGRADE phase).
-        - money <  quota -> state becomes GAME_OVER.
-
-        Must be called while game_state is in QUOTA_CHECK.
-        """
+        
         new_state = game_state.check_quota(self.money, self.quota)
 
         if new_state == State.UPGRADE:
@@ -94,6 +79,6 @@ class QuotaSystem:
         return new_state
 
     def reset(self) -> None:
-        """Back to round 1. Call this together with GameState.reset()."""
+        
         self.money = self.starting_money
         self.quota = self.quota_for_round(1)

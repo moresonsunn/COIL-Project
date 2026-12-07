@@ -1,10 +1,4 @@
-"""Generates simple placeholder images for every card in data/cards.json.
 
-Run from the project root:   python tools/make_placeholder_cards.py
-Needs Pillow:                pip install pillow
-
-Replace the generated PNGs with real artwork later (same file name, same size).
-"""
 import sys
 from pathlib import Path
 
