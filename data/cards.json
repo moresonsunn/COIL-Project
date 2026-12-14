@@ -1,0 +1,12 @@
+[
+  { "rarity": "Common", "name": "Rusty Coin", "picture": "assets/cards/rusty_coin.png", "value": 5 },
+  { "rarity": "Common", "name": "Copper Pouch", "picture": "assets/cards/copper_pouch.png", "value": 10 },
+  { "rarity": "Common", "name": "Lucky Penny", "picture": "assets/cards/lucky_penny.png", "value": 15 },
+  { "rarity": "Common", "name": "Wooden Chest", "picture": "assets/cards/wooden_chest.png", "value": 20 },
+  { "rarity": "Rare", "name": "Silver Ring", "picture": "assets/cards/silver_ring.png", "value": 40 },
+  { "rarity": "Rare", "name": "Gold Bar", "picture": "assets/cards/gold_bar.png", "value": 60 },
+  { "rarity": "Rare", "name": "Jeweled Dagger", "picture": "assets/cards/jeweled_dagger.png", "value": 80 },
+  { "rarity": "Epic", "name": "Dragon Scale", "picture": "assets/cards/dragon_scale.png", "value": 150 },
+  { "rarity": "Epic", "name": "Royal Crown", "picture": "assets/cards/royal_crown.png", "value": 220 },
+  { "rarity": "Legendary", "name": "Phoenix Feather", "picture": "assets/cards/phoenix_feather.png", "value": 500 }
+]
